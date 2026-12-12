@@ -27,6 +27,8 @@ password's **name**.
 
 - Touch ID is asked by this module's helper program, not tied to the Keychain item by macOS (that needs a signed
   app). The item is guarded like any other in your login keychain: another program must ask before reading it.
+- The helper isn't signed by a developer, so after an update of this module macOS may ask once to let
+  `mh-credential-helper` use its Keychain item: choose Always Allow.
 - Safari's AutoFill can take the focus from a login form before the password arrives: click into the field
   first.
 - The log says what happened (typed, cancelled, nothing saved, no Accessibility), never the password.
