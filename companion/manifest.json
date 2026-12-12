@@ -1,0 +1,30 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "generic-keychain-password",
+	"name": "generic-keychain-password",
+	"shortname": "keychain-password",
+	"description": "Touch ID, then a password from the macOS Keychain typed into the field in front (no clipboard)",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bromptonista/companion-module-keychain-password.git",
+	"bugs": "https://github.com/bromptonista/companion-module-keychain-password/issues",
+	"maintainers": [
+		{
+			"name": "bromptonista"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../dist/main.js",
+		"permissions": {
+			"child-process": true
+		}
+	},
+	"legacyIds": [],
+	"manufacturer": "Generic",
+	"products": ["Keychain Password"],
+	"keywords": ["password", "keychain", "Touch ID", "keyboard", "macOS"]
+}

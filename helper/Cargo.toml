@@ -1,0 +1,18 @@
+[package]
+name = "mh-credential-helper"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Companion's Password actions: Touch ID, then a password from the macOS Keychain typed into the field in front"
+
+[dependencies]
+# the steps (confirm, read, type, wipe) and the Touch ID gate, shared with HubDeck and the OpenDeck plugin
+mh-credential = { git = "https://github.com/bromptonista/hubdeck", rev = "482007a83d07c176581e46fede59d645c904da9e" }
+zeroize = "1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+enigo = "0.6"
+
+[profile.release]
+strip = true
